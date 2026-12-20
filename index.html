@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Research Portfolio | Professor &amp; Researcher</title>
+    <meta
+      name="description"
+      content="A futuristic, interactive multi-page digital portfolio for a college professor and researcher featuring editable academic records, searchable publications, patents, and 3D research visuals."
+    />
+    <meta property="og:title" content="Academic Research Portfolio | Professor &amp; Researcher" />
+    <meta
+      property="og:description"
+      content="A futuristic, interactive multi-page digital portfolio for a college professor and researcher featuring editable academic records, searchable publications, patents, and 3D research visuals."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#03060E] dark:text-slate-100 antialiased selection:bg-blue-600/30 selection:text-blue-900 dark:selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
